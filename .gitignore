@@ -1,0 +1,18 @@
+# Large binaries — not redistributed
+*.npz
+*.npy
+*.keras
+
+# Python / Jupyter
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Node
+node_modules/
+
+# OS / tooling
+.DS_Store
+.claude/
+~$*
